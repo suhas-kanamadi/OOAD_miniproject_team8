@@ -1,0 +1,14 @@
+package model.booking;
+
+public enum BookingState {
+    BROWSING,
+    SHOW_SELECTED,
+    SEATS_SELECTED,
+    SEATS_LOCKED,
+    PAYMENT_PENDING,
+    BOOKING_CONFIRMED,
+    PAYMENT_FAILED,
+    TICKET_ISSUED,
+    SEATS_RELEASED,
+    CANCELLED
+}
